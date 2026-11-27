@@ -11,8 +11,13 @@ description: |
   a native GPU compositor and software fallbacks.
 
   Launch OpenScreen from the application menu or run openscreen. Screen
-  capture requires PipeWire and a desktop ScreenCast portal. Connect the
-  pipewire and audio-record interfaces for audio, and camera for a webcam.
+  capture requires PipeWire and a desktop ScreenCast portal. For system
+  audio, connect pipewire. To record the microphone, also connect audio-record:
+
+     sudo snap connect openscreen:pipewire
+     sudo snap connect openscreen:audio-record
+
+  For an optional webcam overlay, connect the camera interface.
 license: MIT
 grade: stable
 confinement: strict
