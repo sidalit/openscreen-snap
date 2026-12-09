@@ -42,6 +42,7 @@ apps:
       - home
       - network
       - network-bind
+      - network-status
       - browser-support
       - audio-playback
       - audio-record
